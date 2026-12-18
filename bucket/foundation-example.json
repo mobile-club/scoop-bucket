@@ -1,12 +1,12 @@
 {
-  "version": "0.4.6",
+  "version": "0.4.7",
   "description": "foundation-example CLI",
   "homepage": "https://github.com/mobile-club/foundation-example-cli",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.6/foundation-example-0.4.6-win32-x64.zip",
-      "hash": "2b4a6f10a15a3036729ae471aa74d07fabbde4c68ad9706aee73c2f4b147870a"
+      "url": "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.7/foundation-example-0.4.7-win32-x64.zip",
+      "hash": "ef9a045d5799f0265b8bfb65e39f6157247e028cc007d006d67500c291853bd5"
     }
   },
   "bin": "foundation-example/bin/foundation-example.cmd",
