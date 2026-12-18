@@ -1,12 +1,12 @@
 {
-  "version": "0.50.0",
+  "version": "0.51.0",
   "description": "reclaim CLI",
   "homepage": "https://github.com/mobile-club/reclaim-cli",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mobile-club/reclaim-cli/releases/download/v0.50.0/reclaim-0.50.0-win32-x64.zip",
-      "hash": "9ccc24a28f209a2655fa22fa416ef15d0b5ed8e6fc6a3e37667cd2b5158c10bd"
+      "url": "https://github.com/mobile-club/reclaim-cli/releases/download/v0.51.0/reclaim-0.51.0-win32-x64.zip",
+      "hash": "5b662e1fa239c2a3eee039621fb6408e17f7c2d0b0f43c0f4a4a2290ccbdb9c4"
     }
   },
   "bin": "reclaim/bin/reclaim.cmd",
