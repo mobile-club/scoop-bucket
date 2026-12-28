@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "description": "verdict-internal CLI",
+  "homepage": "https://github.com/mobile-club/verdict-cli",
+  "license": "Proprietary",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/mobile-club/verdict-cli/releases/download/v0.1.0/verdict-internal-0.1.0-win32-x64.zip",
+      "hash": "f6faf5df9e48932e58449d15e81ad4995d3dce6887d2279b77afaf999f50fdf4"
+    }
+  },
+  "bin": "verdict-internal/bin/verdict-internal.cmd",
+  "post_install": [
+    "Set-Content -LiteralPath \"$dir\\.install-channel\" -Value 'scoop' -NoNewline -Encoding ascii"
+  ]
+}
